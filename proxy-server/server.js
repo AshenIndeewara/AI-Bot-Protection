@@ -97,6 +97,6 @@ app.get("/api/stats", async (req, res) => {
   });
 });
 
-app.listen(3001, () => {
-  console.log("AI Shield Proxy running on port 3001");
+app.listen(process.env.BACKEND_PORT || 3001, () => {
+  console.log("AI Shield Proxy running on port " + (process.env.BACKEND_PORT || 3001));
 });

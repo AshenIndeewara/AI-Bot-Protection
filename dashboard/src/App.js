@@ -21,7 +21,7 @@ function App() {
 
   useEffect(() => {
     const fetchStats = () => {
-      axios.get(`http://localhost:3001/api/stats?page=${page}&limit=${limit}`)
+      axios.get(`http://localhost:5000/api/stats?page=${page}&limit=${limit}`)
         .then(res => setStats(res.data))
         .catch(err => {
           console.error("Failed to fetch API stats, using fallback mock data for UI visualization.", err);

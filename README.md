@@ -30,6 +30,7 @@ Add necessary keys such as your MongoDB URI and `OPENROUTER_API_KEY`:
 ```env
 MONGO_URI=mongodb://localhost:27017/aishield
 OPENROUTER_API_KEY=your_api_key_here
+USER_AGENTS_FILE=path_to_user_agents.json
 ```
 
 ### 2. AI Engine (Python)
@@ -50,7 +51,7 @@ cd ../proxy-server
 npm install
 node server.js
 ```
-*The Proxy Server will run on `http://localhost:3001`.*
+*The Proxy Server will run on `http://localhost:5000`.*
 
 ### 4. Admin Dashboard (React)
 Navigate to the dashboard directory.
